@@ -1,7 +1,7 @@
 {
   "name": "@pittica/google-business-intelligence-csv",
   "private": false,
-  "version": "1.6.8",
+  "version": "1.6.9",
   "description": "CSV importer for business intelligence for Google Cloud.",
   "main": "dist/index.js",
   "scripts": {
@@ -28,17 +28,17 @@
     "node": ">=24.11.0"
   },
   "dependencies": {
-    "@pittica/google-bigquery-helpers": "^1.7.0",
-    "@pittica/google-business-intelligence-configuration": "^1.0.7",
-    "@pittica/google-business-intelligence-helpers": "^1.17.4",
-    "@pittica/google-cloud-storage-helpers": "^1.7.3",
-    "@pittica/logger-helpers": "^1.2.2",
-    "date-and-time": "^4.7.2"
+    "@pittica/google-bigquery-helpers": "^1.7.1",
+    "@pittica/google-business-intelligence-configuration": "^1.0.8",
+    "@pittica/google-business-intelligence-helpers": "^1.17.5",
+    "@pittica/google-cloud-storage-helpers": "^1.7.4",
+    "@pittica/logger-helpers": "^1.2.3",
+    "date-and-time": "^4.9.1"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
+    "@babel/cli": "^8.1.8",
     "mkdirp": "^3.0.1",
-    "prettier": "^3.10.1",
-    "rimraf": "^6.1.4"
+    "prettier": "^3.10.3",
+    "rimraf": "^6.1.6"
   }
 }
